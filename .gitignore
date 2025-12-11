@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CellAutomates/copilot-chat/5774015b/sessions
+/.vs/CellAutomates/CopilotIndices/17.14.1231.31060
+/.vs
+/MichaelFouks.CellAutomates.GUI.WPF/obj
+/MichaelFouks.CellAutomates.GUI.WPF/bin/Debug/net8.0-windows
